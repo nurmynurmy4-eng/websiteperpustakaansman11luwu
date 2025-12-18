@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Perpustakaan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Data Peminjaman Buku</h2>
+
+    <table id="tabelData">
+        <thead>
+            <tr>
+                <th>No</th>
+                <th>Nama</th>
+                <th>Kelas</th>
+                <th>Nama Buku</th>
+            </tr>
+        </thead>
+        <tbody id="dataBody">
+            <!-- data otomatis masuk di sini -->
+        </tbody>
+    </table>
+
+    <button onclick="resetData()" class="reset">Reset Tabel</button>
+    <button onclick="exportWord()" class="export">Export ke Word</button>
+
+    <p><a href="index.html">Kembali ke User</a></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
